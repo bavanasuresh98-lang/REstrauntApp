@@ -13,7 +13,7 @@ To design a website for a restaurant of my choice using HTML and CSS.
 7. Add my name in the footer of every page.
 8. Open each page in the browser and check the links.
 
-## COLOR SCHEME
+## style.css
 Write the colors you used here, for example: Primary - (color), Background - (color), Text - (color).
 
 ## OUTPUT
@@ -25,8 +25,6 @@ Write the colors you used here, for example: Primary - (color), Background - (co
 ![Admin](admin_page.png)
 ### Contact Us Page
 ![Contact](contact_page.png)
-
-Lab report: [Output5.pdf](Output5.pdf)
 
 ## RESULT
 A restaurant website with Home, Menu, Administration and Contact Us pages was successfully designed using HTML and CSS.
