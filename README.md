@@ -1,28 +1,32 @@
-# REstrauntApp
-AIM :
+# Restaurant Website
 
-To design a website for a Restaurant of your choice.
+## AIM
+To design a website for a restaurant of my choice using HTML and CSS.
 
-Submission:
+## ALGORITHM
+1. Create the project folder and add the images folder.
+2. Create index.html (Home page) with the banner and navigation menu.
+3. Create menu.html showing at least twelve food items.
+4. Create admin.html with six people, their photos and designations.
+5. Create contact.html with the address, phone number and e-mail.
+6. Design all pages with style.css using my own color scheme.
+7. Add my name in the footer of every page.
+8. Open each page in the browser and check the links.
 
-Mention the GitHub Repo URL, Website URL in the submission text and attach the lab report pdf.
+## COLOR SCHEME
+Write the colors you used here, for example: Primary - (color), Background - (color), Text - (color).
 
-Note:  
+## OUTPUT
+### Home Page
+![Home](home.png)
+### Menu Page
+![Menu](menu_page.png)
+### Administration Page
+![Admin](admin_page.png)
+### Contact Us Page
+![Contact](contact_page.png)
 
-Create a website with a minimum of four menus and add the following additional information
+Lab report: [Output5.pdf](Output5.pdf)
 
-1) Home page must be exactly like the sample page given below.
-
-2) Display at least twelve food items on the MENU page.
-
-3) Add six people with photos and designations on the ADMINISTRATION page.
-
-4) Add contact address with phone and e-mail on the CONTACT US page.
-
-5) Change the banner image and color scheme.
-
-6) Mention your name in the footer.
-
-7) Choose the appropriate color scheme and mention it in the report.
-
-8) External library/frameworks are not allowed, Write your own HTML and CSS.
+## RESULT
+A restaurant website with Home, Menu, Administration and Contact Us pages was successfully designed using HTML and CSS.
